@@ -2,7 +2,7 @@
 
 An interactive data analysis dashboard designed to monitor **hospital patient records, mortality rates, and risk levels**, enabling healthcare administrators to detect high-risk periods and make data-driven decisions.
 
-![Hospital Records Analysis Dashboard](dashboard.png)
+![Hospital Records Analysis Dashboard](hospital.png)
 
 ## 🎯 Business Problem
 With **403 recorded patient cases** over the year, hospital management lacked clear visibility into monthly mortality trends and risk distribution. Key questions needed answers:
